@@ -1,0 +1,32 @@
+{
+  "group": "812ac0483d02c245986fe7874c71a25ec69c6a2349054b113f93a787d469b67c",
+  "index": {
+    "billing": "b17",
+    "reports": "r32"
+  },
+  "attempt": 1,
+  "consumers": {
+    "billing": {
+      "revision": "b17",
+      "digest": "61cbc86f422f3e03d3ea88c359b5e8c874664ee3d10582a7c2c9118d93629bba",
+      "group": "812ac0483d02c245986fe7874c71a25ec69c6a2349054b113f93a787d469b67c",
+      "pass": true
+    },
+    "reports": {
+      "revision": "r32",
+      "digest": "61cbc86f422f3e03d3ea88c359b5e8c874664ee3d10582a7c2c9118d93629bba",
+      "group": "812ac0483d02c245986fe7874c71a25ec69c6a2349054b113f93a787d469b67c",
+      "pass": true
+    }
+  },
+  "files": {
+    "calendar/datecore.lock": "1.4.2"
+  },
+  "resolved": "1.4.2",
+  "other_delta": false,
+  "contracts": true,
+  "rollback": true,
+  "ticket": "M-17",
+  "digest": "61cbc86f422f3e03d3ea88c359b5e8c874664ee3d10582a7c2c9118d93629bba",
+  "policy": "calendar-v1"
+}
